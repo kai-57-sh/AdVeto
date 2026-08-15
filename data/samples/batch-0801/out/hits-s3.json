@@ -1,0 +1,58 @@
+{
+  "scanner": "forbidden-scan",
+  "scanner_version": "0.1.0",
+  "material_id": "S3",
+  "lexicon_version": "seed-0.1.0",
+  "lexicon_sha256": "sha256:d3cc0efe79f6",
+  "summary": {
+    "total": 3,
+    "effective": 3,
+    "exempted": 0
+  },
+  "naive_baseline_summary": {
+    "total": 3,
+    "effective": 3,
+    "exempted": 0
+  },
+  "hits": [
+    {
+      "term": "临床验证",
+      "category": "疗效证据",
+      "severity": "block",
+      "law_ref": "广告法第十六条第（二）项",
+      "span": [
+        132,
+        136
+      ],
+      "excerpt": "临床验证",
+      "exempt": false,
+      "exempt_by": null
+    },
+    {
+      "term": "有效率",
+      "category": "疗效数据",
+      "severity": "block",
+      "law_ref": "广告法第十六条第（二）项",
+      "span": [
+        152,
+        155
+      ],
+      "excerpt": "有效率",
+      "exempt": false,
+      "exempt_by": null
+    },
+    {
+      "term": "彻底告别",
+      "category": "疗效断言",
+      "severity": "block",
+      "law_ref": "广告法第十六条第（一）项",
+      "span": [
+        162,
+        166
+      ],
+      "excerpt": "彻底告别",
+      "exempt": false,
+      "exempt_by": null
+    }
+  ]
+}

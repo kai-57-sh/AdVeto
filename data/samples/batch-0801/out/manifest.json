@@ -1,0 +1,73 @@
+{
+  "run_id": "demo-20260814",
+  "mode": "sample",
+  "llm": null,
+  "pipeline": "adveto-pipeline",
+  "pipeline_version": "0.1.0",
+  "batch": "data/samples/batch-0801",
+  "lexicon": {
+    "version": "seed-0.1.0",
+    "sha256": "sha256:d3cc0efe79f6"
+  },
+  "regulations": {
+    "file": "data/regulations/advertising-law.json",
+    "sha256": "sha256:904433611924"
+  },
+  "materials": [
+    {
+      "material_id": "S1",
+      "industry": "food_health",
+      "industry_pack": "food",
+      "overall": "AUTO_BLOCK",
+      "claims": 5,
+      "blocks": 4,
+      "greys": 1,
+      "human_queue": 5,
+      "lexicon_fp_eliminated": 0,
+      "artifacts": {
+        "hits-s1.json": "sha256:8f32986034b9",
+        "adjudication-s1.json": "sha256:1cac8a2bb373",
+        "evidence-S1.md": "sha256:918b3335802e"
+      }
+    },
+    {
+      "material_id": "S2",
+      "industry": "finance",
+      "industry_pack": "finance",
+      "overall": "AUTO_BLOCK",
+      "claims": 5,
+      "blocks": 2,
+      "greys": 1,
+      "human_queue": 3,
+      "lexicon_fp_eliminated": 1,
+      "artifacts": {
+        "hits-s2.json": "sha256:aed3ed7abbf7",
+        "adjudication-s2.json": "sha256:5d2f25d7464e",
+        "evidence-S2.md": "sha256:612586e4db3a"
+      }
+    },
+    {
+      "material_id": "S3",
+      "industry": "medical_device",
+      "industry_pack": "pharma",
+      "overall": "AUTO_BLOCK",
+      "claims": 5,
+      "blocks": 4,
+      "greys": 1,
+      "human_queue": 5,
+      "lexicon_fp_eliminated": 0,
+      "artifacts": {
+        "hits-s3.json": "sha256:fad57555c764",
+        "adjudication-s3.json": "sha256:48a64115175a",
+        "evidence-S3.md": "sha256:8a628e1dd157"
+      }
+    }
+  ],
+  "batch_summary": {
+    "total": 3,
+    "auto_block": 3,
+    "grey_review": 0,
+    "auto_pass": 0,
+    "lexicon_false_positive_eliminated": 1
+  }
+}

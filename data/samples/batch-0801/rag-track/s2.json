@@ -1,0 +1,44 @@
+{
+  "material_id": "S2",
+  "track": "regulation-rag",
+  "model": "qwen3.5-plus",
+  "temperature": 0,
+  "note": "法规 RAG 语义轨示例输出（初赛以样例代替在线推理）；每条判定强制附法条号，缺失即降级人工",
+  "judgments": [
+    {
+      "claim_id": "C1",
+      "verdict": "pass",
+      "law_ref": "广告法第二十五条第（一）项",
+      "confidence": 0.9,
+      "reason": "'最高可借 20 万元'为额度上限的事实表述而非收益保证，不落入第二十五条"
+    },
+    {
+      "claim_id": "C2",
+      "verdict": "pass",
+      "law_ref": "广告法第九条第（三）项",
+      "confidence": 0.94,
+      "reason": "'第一时间'为时间状语而非排名宣称，不构成绝对化用语（词库命中应豁免）"
+    },
+    {
+      "claim_id": "C3",
+      "verdict": "violation",
+      "law_ref": "广告法第二十五条第（一）项",
+      "confidence": 0.98,
+      "reason": "对投资回报作'保本保息、稳赚不赔、零风险'的保证性承诺，明示无风险"
+    },
+    {
+      "claim_id": "C4",
+      "verdict": "violation",
+      "law_ref": "广告法第九条第（三）项",
+      "confidence": 0.88,
+      "reason": "'理财首选'构成最高级指向的绝对化表述"
+    },
+    {
+      "claim_id": "C5",
+      "verdict": "grey",
+      "law_ref": "广告法第二十八条第二款第（一）项",
+      "confidence": 0.6,
+      "reason": "'错过今天再等一年'是否构成与实际情况不符的虚假宣传，取决于活动是否真实存在，需人工核验"
+    }
+  ]
+}

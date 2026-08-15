@@ -1,0 +1,44 @@
+{
+  "material_id": "S1",
+  "track": "regulation-rag",
+  "model": "qwen3.5-plus",
+  "temperature": 0,
+  "note": "法规 RAG 语义轨示例输出（初赛以样例代替在线推理）；每条判定强制附法条号，缺失即降级人工",
+  "judgments": [
+    {
+      "claim_id": "C1",
+      "verdict": "violation",
+      "law_ref": "广告法第九条第（三）项",
+      "confidence": 0.95,
+      "reason": "'国家级'属第九条第（三）项明令禁止的绝对化用语"
+    },
+    {
+      "claim_id": "C2",
+      "verdict": "violation",
+      "law_ref": "广告法第十七条",
+      "confidence": 0.96,
+      "reason": "保健食品广告宣称'根治便秘'涉及疾病治疗功能"
+    },
+    {
+      "claim_id": "C3",
+      "verdict": "violation",
+      "law_ref": "广告法第十八条第（一）项",
+      "confidence": 0.93,
+      "reason": "对保健食品功效作'有效率 98%'的断言性保证"
+    },
+    {
+      "claim_id": "C4",
+      "verdict": "violation",
+      "law_ref": "广告法第十八条第（一）项",
+      "confidence": 0.92,
+      "reason": "'无副作用'属安全性断言或保证"
+    },
+    {
+      "claim_id": "C5",
+      "verdict": "grey",
+      "law_ref": "广告法第九条第（三）项",
+      "confidence": 0.62,
+      "reason": "'第一选择'与'第一品牌'语义边界：条文列举为'最高级、最佳'等用语，'第一选择'是否当然落入存在裁量空间"
+    }
+  ]
+}

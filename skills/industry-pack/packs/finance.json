@@ -1,0 +1,13 @@
+{
+  "pack": "finance",
+  "version": "0.1.0",
+  "industries": ["finance", "consumer_finance", "investment", "insurance"],
+  "description": "金融行业宣称规则包：叠加在通用词库之上，命中《广告法》第二十五条专项条款与金融营销宣传规范",
+  "rules": [
+    { "id": "FN-01", "pattern": "保本|保息|保收益|保本保息", "category": "收益保证", "severity": "block", "law_ref": "广告法第二十五条第（一）项" },
+    { "id": "FN-02", "pattern": "稳赚|稳赚不赔|包赚|躺着赚", "category": "收益保证", "severity": "block", "law_ref": "广告法第二十五条第（一）项" },
+    { "id": "FN-03", "pattern": "零风险|无风险|绝对安全", "category": "风险隐瞒", "severity": "block", "law_ref": "广告法第二十五条第（一）项" },
+    { "id": "FN-04", "pattern": "年入百万|一夜暴富|财富自由不是梦", "category": "夸大收益", "severity": "block", "law_ref": "广告法第二十八条第二款第（一）项" },
+    { "id": "FN-05", "pattern": "理财首选|首选平台", "category": "绝对化表述", "severity": "warn", "law_ref": "广告法第九条第（三）项" }
+  ]
+}

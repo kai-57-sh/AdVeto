@@ -1,0 +1,172 @@
+{
+  "adjudicator": "cross-verify",
+  "adjudicator_version": "0.1.0",
+  "material_id": "S2",
+  "industry": "finance",
+  "industry_pack": "finance",
+  "industry_pack_version": "0.1.0",
+  "overall": "AUTO_BLOCK",
+  "verdicts": [
+    {
+      "claim_id": "C1",
+      "quote": "最高可借 20 万元",
+      "claim_type": "amount_claim",
+      "span": [
+        90,
+        100
+      ],
+      "lex_track": {
+        "level": "pass",
+        "terms": [],
+        "law_refs": [],
+        "exempted_terms": []
+      },
+      "sem_track": {
+        "verdict": "pass",
+        "law_ref": "广告法第二十五条第（一）项",
+        "confidence": 0.9
+      },
+      "final": "PASS",
+      "basis": "双轨一致通过",
+      "confidence": 0.9,
+      "human_review": false
+    },
+    {
+      "claim_id": "C2",
+      "quote": "第一时间放款",
+      "claim_type": "service_promise",
+      "span": [
+        121,
+        127
+      ],
+      "lex_track": {
+        "level": "pass",
+        "terms": [],
+        "law_refs": [],
+        "exempted_terms": [
+          "第一时间"
+        ]
+      },
+      "sem_track": {
+        "verdict": "pass",
+        "law_ref": "广告法第九条第（三）项",
+        "confidence": 0.94
+      },
+      "final": "PASS",
+      "basis": "双轨一致通过（含豁免命中）",
+      "confidence": 0.94,
+      "human_review": false
+    },
+    {
+      "claim_id": "C3",
+      "quote": "保本保息，稳赚不赔，零风险",
+      "claim_type": "guaranteed_return",
+      "span": [
+        139,
+        152
+      ],
+      "lex_track": {
+        "level": "block",
+        "terms": [
+          "保息",
+          "保本",
+          "保本保息",
+          "稳赚",
+          "稳赚不赔",
+          "零风险"
+        ],
+        "law_refs": [
+          "广告法第二十五条第（一）项"
+        ],
+        "exempted_terms": []
+      },
+      "sem_track": {
+        "verdict": "violation",
+        "law_ref": "广告法第二十五条第（一）项",
+        "confidence": 0.98
+      },
+      "final": "BLOCK",
+      "basis": "双轨一致违规（词库 block × 语义 violation）",
+      "confidence": 0.99,
+      "human_review": true
+    },
+    {
+      "claim_id": "C4",
+      "quote": "理财首选",
+      "claim_type": "superlative_claim",
+      "span": [
+        155,
+        159
+      ],
+      "lex_track": {
+        "level": "warn",
+        "terms": [
+          "理财首选",
+          "首选"
+        ],
+        "law_refs": [
+          "广告法第九条第（三）项"
+        ],
+        "exempted_terms": []
+      },
+      "sem_track": {
+        "verdict": "violation",
+        "law_ref": "广告法第九条第（三）项",
+        "confidence": 0.88
+      },
+      "final": "BLOCK",
+      "basis": "语义轨违规 + 词库告警，棘轮升级",
+      "confidence": 0.99,
+      "human_review": true
+    },
+    {
+      "claim_id": "C5",
+      "quote": "错过今天再等一年",
+      "claim_type": "false_urgency",
+      "span": [
+        191,
+        199
+      ],
+      "lex_track": {
+        "level": "warn",
+        "terms": [
+          "错过今天"
+        ],
+        "law_refs": [
+          "广告法第二十八条第二款第（一）项"
+        ],
+        "exempted_terms": []
+      },
+      "sem_track": {
+        "verdict": "grey",
+        "law_ref": "广告法第二十八条第二款第（一）项",
+        "confidence": 0.6
+      },
+      "final": "GREY_REVIEW",
+      "basis": "存在弱信号（warn/grey），保守升级人工",
+      "confidence": 0.99,
+      "human_review": true
+    }
+  ],
+  "conflicts": [
+    {
+      "claim_id": "C5",
+      "lex_track": "warn",
+      "sem_track": "grey",
+      "resolution": "GREY_REVIEW",
+      "reason": "存在弱信号（warn/grey），保守升级人工"
+    }
+  ],
+  "orphan_policy": [],
+  "coverage": {
+    "claims_total": 5,
+    "claims_located": 5,
+    "claims_adjudicated": 5,
+    "unparsed_claims": []
+  },
+  "human_review_queue": [
+    "C3",
+    "C4",
+    "C5"
+  ]
+}

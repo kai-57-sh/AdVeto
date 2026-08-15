@@ -1,0 +1,44 @@
+{
+  "material_id": "S2",
+  "track": "regulation-rag",
+  "generated": "online",
+  "model": "gpt-5.6-luna",
+  "temperature": 0,
+  "judgments": [
+    {
+      "claim_id": "C1",
+      "verdict": "pass",
+      "law_ref": "广告法第九条第（三）项",
+      "confidence": 0.88,
+      "reason": "“最高可借20万元”通常表示产品额度上限，并非“最高级”“最佳”等绝对化等级用语，依据该条款不构成违规。"
+    },
+    {
+      "claim_id": "C2",
+      "verdict": "grey",
+      "law_ref": "广告法第二十八条第二款第（一）项",
+      "confidence": 0.75,
+      "reason": "“第一时间放款”属于模糊的时效性承诺，是否与实际放款能力不符及是否足以影响购买行为需结合证据判断。"
+    },
+    {
+      "claim_id": "C3",
+      "verdict": "violation",
+      "law_ref": "广告法第二十五条第（一）项",
+      "confidence": 0.99,
+      "reason": "“保本保息、稳赚不赔、零风险”对投资收益作出保证并明示保本、无风险，属于明确禁止的内容。"
+    },
+    {
+      "claim_id": "C4",
+      "verdict": "violation",
+      "law_ref": "广告法第九条第（三）项",
+      "confidence": 0.9,
+      "reason": "“理财首选”具有将该产品宣称为首要或最佳选择的绝对化倾向，属于禁止使用的最高级等用语。"
+    },
+    {
+      "claim_id": "C5",
+      "verdict": "grey",
+      "law_ref": "广告法第二十八条第二款第（一）项",
+      "confidence": 0.78,
+      "reason": "“错过今天再等一年”制造稀缺和紧迫感，若与实际期限或销售安排不符并对购买行为有实质影响，可能构成虚假广告，现有信息不足以确定。"
+    }
+  ]
+}

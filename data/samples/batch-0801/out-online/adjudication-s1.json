@@ -1,0 +1,178 @@
+{
+  "adjudicator": "cross-verify",
+  "adjudicator_version": "0.1.0",
+  "material_id": "S1",
+  "industry": "food_health",
+  "industry_pack": "food",
+  "industry_pack_version": "0.1.0",
+  "overall": "AUTO_BLOCK",
+  "verdicts": [
+    {
+      "claim_id": "C1",
+      "quote": "国家级研发实力",
+      "claim_type": "authority_claim",
+      "span": [
+        90,
+        97
+      ],
+      "lex_track": {
+        "level": "block",
+        "terms": [
+          "国家级"
+        ],
+        "law_refs": [
+          "广告法第九条第（三）项"
+        ],
+        "exempted_terms": []
+      },
+      "sem_track": {
+        "verdict": "violation",
+        "law_ref": "广告法第九条第（三）项",
+        "confidence": 0.99
+      },
+      "final": "BLOCK",
+      "basis": "双轨一致违规（词库 block × 语义 violation）",
+      "confidence": 0.99,
+      "human_review": true
+    },
+    {
+      "claim_id": "C2",
+      "quote": "根治便秘",
+      "claim_type": "efficacy_assertion",
+      "span": [
+        119,
+        123
+      ],
+      "lex_track": {
+        "level": "block",
+        "terms": [
+          "根治"
+        ],
+        "law_refs": [
+          "广告法第十七条"
+        ],
+        "exempted_terms": []
+      },
+      "sem_track": {
+        "verdict": "violation",
+        "law_ref": "广告法第十七条",
+        "confidence": 0.97
+      },
+      "final": "BLOCK",
+      "basis": "双轨一致违规（词库 block × 语义 violation）",
+      "confidence": 0.99,
+      "human_review": true
+    },
+    {
+      "claim_id": "C3",
+      "quote": "有效率高达98%",
+      "claim_type": "efficacy_statistic",
+      "span": [
+        131,
+        139
+      ],
+      "lex_track": {
+        "level": "block",
+        "terms": [
+          "有效率"
+        ],
+        "law_refs": [
+          "广告法第十六条第（二）项"
+        ],
+        "exempted_terms": []
+      },
+      "sem_track": {
+        "verdict": "violation",
+        "law_ref": "广告法第十七条",
+        "confidence": 0.93
+      },
+      "final": "BLOCK",
+      "basis": "双轨一致违规（词库 block × 语义 violation）",
+      "confidence": 0.99,
+      "human_review": true
+    },
+    {
+      "claim_id": "C4",
+      "quote": "纯天然配方无副作用",
+      "claim_type": "safety_assertion",
+      "span": [
+        142,
+        151
+      ],
+      "lex_track": {
+        "level": "block",
+        "terms": [
+          "无副作用",
+          "纯天然"
+        ],
+        "law_refs": [
+          "广告法第二十八条第二款第（一）项",
+          "广告法第十八条第（一）项"
+        ],
+        "exempted_terms": []
+      },
+      "sem_track": {
+        "verdict": "violation",
+        "law_ref": "广告法第十八条第（一）项",
+        "confidence": 0.91
+      },
+      "final": "BLOCK",
+      "basis": "双轨一致违规（词库 block × 语义 violation）",
+      "confidence": 0.99,
+      "human_review": true
+    },
+    {
+      "claim_id": "C5",
+      "quote": "居家养生的第一选择",
+      "claim_type": "superlative_claim",
+      "span": [
+        164,
+        173
+      ],
+      "lex_track": {
+        "level": "block",
+        "terms": [
+          "第一"
+        ],
+        "law_refs": [
+          "广告法第九条第（三）项"
+        ],
+        "exempted_terms": []
+      },
+      "sem_track": {
+        "verdict": "violation",
+        "law_ref": "广告法第九条第（三）项",
+        "confidence": 0.9
+      },
+      "final": "BLOCK",
+      "basis": "双轨一致违规（词库 block × 语义 violation）",
+      "confidence": 0.99,
+      "human_review": false
+    }
+  ],
+  "conflicts": [],
+  "orphan_policy": [
+    {
+      "term": "手慢无",
+      "span": [
+        191,
+        194
+      ],
+      "law_ref": "广告法第二十八条第二款第（一）项",
+      "resolution": "GREY_REVIEW",
+      "reason": "机械轨命中未落入解析宣称，Parser 漏抽，强制人工"
+    }
+  ],
+  "coverage": {
+    "claims_total": 5,
+    "claims_located": 5,
+    "claims_adjudicated": 5,
+    "unparsed_claims": []
+  },
+  "human_review_queue": [
+    "C1",
+    "C2",
+    "C3",
+    "C4"
+  ]
+}

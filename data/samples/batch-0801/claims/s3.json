@@ -1,0 +1,13 @@
+{
+  "material_id": "S3",
+  "material_file": "materials/S3-医疗器械-详情页.md",
+  "industry": "medical_device",
+  "parser": "claim-extract@0.1.0（初赛以样例输出代替 LLM 解析，quote 定位由管线自动完成）",
+  "claims": [
+    { "id": "C1", "quote": "医用级脉冲理疗", "claim_type": "medical_term", "confidence": 0.85 },
+    { "id": "C2", "quote": "临床验证", "claim_type": "efficacy_evidence", "confidence": 0.97 },
+    { "id": "C3", "quote": "有效率高达 92%", "claim_type": "efficacy_statistic", "confidence": 0.98 },
+    { "id": "C4", "quote": "彻底告别颈椎酸痛", "claim_type": "efficacy_assertion", "confidence": 0.96 },
+    { "id": "C5", "quote": "比牵引理疗更安全", "claim_type": "comparative_safety", "confidence": 0.91 }
+  ]
+}

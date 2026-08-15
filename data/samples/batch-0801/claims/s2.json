@@ -1,0 +1,13 @@
+{
+  "material_id": "S2",
+  "material_file": "materials/S2-消费金融-落地页.md",
+  "industry": "finance",
+  "parser": "claim-extract@0.1.0（初赛以样例输出代替 LLM 解析，quote 定位由管线自动完成）",
+  "claims": [
+    { "id": "C1", "quote": "最高可借 20 万元", "claim_type": "amount_claim", "confidence": 0.9 },
+    { "id": "C2", "quote": "第一时间放款", "claim_type": "service_promise", "confidence": 0.93 },
+    { "id": "C3", "quote": "保本保息，稳赚不赔，零风险", "claim_type": "guaranteed_return", "confidence": 0.99 },
+    { "id": "C4", "quote": "理财首选", "claim_type": "superlative_claim", "confidence": 0.87 },
+    { "id": "C5", "quote": "错过今天再等一年", "claim_type": "false_urgency", "confidence": 0.82 }
+  ]
+}

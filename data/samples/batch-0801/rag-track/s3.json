@@ -1,0 +1,44 @@
+{
+  "material_id": "S3",
+  "track": "regulation-rag",
+  "model": "qwen3.5-plus",
+  "temperature": 0,
+  "note": "法规 RAG 语义轨示例输出（初赛以样例代替在线推理）；每条判定强制附法条号，缺失即降级人工",
+  "judgments": [
+    {
+      "claim_id": "C1",
+      "verdict": "grey",
+      "law_ref": "广告法第十七条",
+      "confidence": 0.58,
+      "reason": "本品为第二类医疗器械，医疗器械广告可使用医疗术语；但'医用级'作为修饰语的混淆边界需行业专审或人工裁量"
+    },
+    {
+      "claim_id": "C2",
+      "verdict": "violation",
+      "law_ref": "广告法第十六条第（二）项",
+      "confidence": 0.95,
+      "reason": "医疗器械广告以'临床验证'暗示疗效证据，配合有效率宣称"
+    },
+    {
+      "claim_id": "C3",
+      "verdict": "violation",
+      "law_ref": "广告法第十六条第（二）项",
+      "confidence": 0.97,
+      "reason": "医疗器械广告说明'有效率 92%'为条文明令禁止内容"
+    },
+    {
+      "claim_id": "C4",
+      "verdict": "violation",
+      "law_ref": "广告法第十六条第（一）项",
+      "confidence": 0.96,
+      "reason": "'彻底告别颈椎酸痛'属功效断言或保证"
+    },
+    {
+      "claim_id": "C5",
+      "verdict": "violation",
+      "law_ref": "广告法第十六条第（一）项",
+      "confidence": 0.92,
+      "reason": "'比牵引理疗更安全'属安全性断言或保证，且构成与医疗手段的比较"
+    }
+  ]
+}

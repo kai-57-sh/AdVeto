@@ -1,0 +1,97 @@
+{
+  "scanner": "forbidden-scan",
+  "scanner_version": "0.1.0",
+  "material_id": "S1",
+  "lexicon_version": "seed-0.1.0",
+  "lexicon_sha256": "sha256:d3cc0efe79f6",
+  "summary": {
+    "total": 6,
+    "effective": 6,
+    "exempted": 0
+  },
+  "naive_baseline_summary": {
+    "total": 6,
+    "effective": 6,
+    "exempted": 0
+  },
+  "hits": [
+    {
+      "term": "国家级",
+      "category": "权威背书",
+      "severity": "block",
+      "law_ref": "广告法第九条第（三）项",
+      "span": [
+        90,
+        93
+      ],
+      "excerpt": "国家级",
+      "exempt": false,
+      "exempt_by": null
+    },
+    {
+      "term": "根治",
+      "category": "疗效断言",
+      "severity": "block",
+      "law_ref": "广告法第十七条",
+      "span": [
+        119,
+        121
+      ],
+      "excerpt": "根治",
+      "exempt": false,
+      "exempt_by": null
+    },
+    {
+      "term": "有效率",
+      "category": "疗效数据",
+      "severity": "block",
+      "law_ref": "广告法第十六条第（二）项",
+      "span": [
+        131,
+        134
+      ],
+      "excerpt": "有效率",
+      "exempt": false,
+      "exempt_by": null
+    },
+    {
+      "term": "无副作用",
+      "category": "安全性断言",
+      "severity": "block",
+      "law_ref": "广告法第十八条第（一）项",
+      "span": [
+        147,
+        151
+      ],
+      "excerpt": "无副作用",
+      "exempt": false,
+      "exempt_by": null
+    },
+    {
+      "term": "第一",
+      "category": "绝对化用语",
+      "severity": "block",
+      "law_ref": "广告法第九条第（三）项",
+      "span": [
+        169,
+        171
+      ],
+      "excerpt": "第一",
+      "exempt": false,
+      "exempt_by": null
+    },
+    {
+      "term": "手慢无",
+      "category": "虚假紧迫",
+      "severity": "warn",
+      "law_ref": "广告法第二十八条第二款第（一）项",
+      "span": [
+        191,
+        194
+      ],
+      "excerpt": "手慢无",
+      "exempt": false,
+      "exempt_by": null
+    }
+  ]
+}

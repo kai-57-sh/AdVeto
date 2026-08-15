@@ -1,0 +1,44 @@
+{
+  "material_id": "S3",
+  "track": "regulation-rag",
+  "generated": "online",
+  "model": "gpt-5.6-luna",
+  "temperature": 0,
+  "judgments": [
+    {
+      "claim_id": "C1",
+      "verdict": "pass",
+      "law_ref": "广告法第十七条",
+      "confidence": 0.76,
+      "reason": "该宣称虽使用“医用级”“理疗”等医疗相关用语，但素材属于医疗器械广告，依据该条款不适用其对其他广告的禁止规定，且本身未明确作出功效或安全性保证。"
+    },
+    {
+      "claim_id": "C2",
+      "verdict": "grey",
+      "law_ref": "广告法第二十八条第二款第（一）项",
+      "confidence": 0.68,
+      "reason": "“临床验证”属于临床证据性质的事实宣称，是否与实际验证情况相符及是否足以影响购买行为，现有信息不足以确定。"
+    },
+    {
+      "claim_id": "C3",
+      "verdict": "violation",
+      "law_ref": "广告法第十六条第（二）项",
+      "confidence": 0.99,
+      "reason": "“有效率高达92%”明确说明医疗器械的有效率，属于医疗器械广告禁止的有效率说明。"
+    },
+    {
+      "claim_id": "C4",
+      "verdict": "violation",
+      "law_ref": "广告法第十六条第（一）项",
+      "confidence": 0.97,
+      "reason": "“彻底告别颈椎酸痛”对医疗器械治疗效果作出绝对化、保证性表述，属于功效断言或保证。"
+    },
+    {
+      "claim_id": "C5",
+      "verdict": "violation",
+      "law_ref": "广告法第十六条第（一）项",
+      "confidence": 0.91,
+      "reason": "“比牵引理疗更安全”对医疗器械安全性作出比较性断言，属于安全性断言。"
+    }
+  ]
+}

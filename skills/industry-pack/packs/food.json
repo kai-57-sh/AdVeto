@@ -1,0 +1,13 @@
+{
+  "pack": "food",
+  "version": "0.1.0",
+  "industries": ["food", "food_health", "health_supplement"],
+  "description": "食品/保健食品行业宣称规则包：叠加在通用词库之上，命中《广告法》第十七、十八条专项条款",
+  "rules": [
+    { "id": "FD-01", "pattern": "根治|治愈|治疗|防癌|抗癌", "category": "疾病治疗功能", "severity": "block", "law_ref": "广告法第十八条第（二）项" },
+    { "id": "FD-02", "pattern": "无副作用|绝对安全|零负担", "category": "安全性断言", "severity": "block", "law_ref": "广告法第十八条第（一）项" },
+    { "id": "FD-03", "pattern": "有效率|有效率达", "category": "功效断言", "severity": "block", "law_ref": "广告法第十八条第（一）项" },
+    { "id": "FD-04", "pattern": "替代药物|不用吃药|停药", "category": "药物替代暗示", "severity": "block", "law_ref": "广告法第十七条" },
+    { "id": "FD-05", "pattern": "纯天然", "category": "表述边界", "severity": "warn", "law_ref": "广告法第二十八条第二款第（一）项" }
+  ]
+}

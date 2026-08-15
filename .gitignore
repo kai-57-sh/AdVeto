@@ -1,0 +1,17 @@
+# 密钥与环境
+.env
+
+# 构建产物（可由 make packages 复现）
+packages/
+
+# 运行证据 data/samples/*/out/ 与 out-online/ 有意入库：out/ 为确定性可复现基准，
+# out-online/ 为在线推理（gpt-5.6-luna）实测记录
+
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+
+# 系统
+.DS_Store

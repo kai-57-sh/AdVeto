@@ -1,0 +1,110 @@
+{
+  "scanner": "forbidden-scan",
+  "scanner_version": "0.1.0",
+  "material_id": "S2",
+  "lexicon_version": "seed-0.1.0",
+  "lexicon_sha256": "sha256:d3cc0efe79f6",
+  "summary": {
+    "total": 7,
+    "effective": 6,
+    "exempted": 1
+  },
+  "naive_baseline_summary": {
+    "total": 7,
+    "effective": 7,
+    "exempted": 0
+  },
+  "hits": [
+    {
+      "term": "第一",
+      "category": "绝对化用语",
+      "severity": "block",
+      "law_ref": "广告法第九条第（三）项",
+      "span": [
+        121,
+        123
+      ],
+      "excerpt": "第一",
+      "exempt": true,
+      "exempt_by": "第一时间"
+    },
+    {
+      "term": "保本",
+      "category": "保证收益",
+      "severity": "block",
+      "law_ref": "广告法第二十五条第（一）项",
+      "span": [
+        139,
+        141
+      ],
+      "excerpt": "保本",
+      "exempt": false,
+      "exempt_by": null
+    },
+    {
+      "term": "保息",
+      "category": "保证收益",
+      "severity": "block",
+      "law_ref": "广告法第二十五条第（一）项",
+      "span": [
+        141,
+        143
+      ],
+      "excerpt": "保息",
+      "exempt": false,
+      "exempt_by": null
+    },
+    {
+      "term": "稳赚",
+      "category": "保证收益",
+      "severity": "block",
+      "law_ref": "广告法第二十五条第（一）项",
+      "span": [
+        144,
+        146
+      ],
+      "excerpt": "稳赚",
+      "exempt": false,
+      "exempt_by": null
+    },
+    {
+      "term": "零风险",
+      "category": "保证收益",
+      "severity": "block",
+      "law_ref": "广告法第二十五条第（一）项",
+      "span": [
+        149,
+        152
+      ],
+      "excerpt": "零风险",
+      "exempt": false,
+      "exempt_by": null
+    },
+    {
+      "term": "首选",
+      "category": "绝对化用语",
+      "severity": "warn",
+      "law_ref": "广告法第九条第（三）项",
+      "span": [
+        157,
+        159
+      ],
+      "excerpt": "首选",
+      "exempt": false,
+      "exempt_by": null
+    },
+    {
+      "term": "错过今天",
+      "category": "虚假紧迫",
+      "severity": "warn",
+      "law_ref": "广告法第二十八条第二款第（一）项",
+      "span": [
+        191,
+        195
+      ],
+      "excerpt": "错过今天",
+      "exempt": false,
+      "exempt_by": null
+    }
+  ]
+}

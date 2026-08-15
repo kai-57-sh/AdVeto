@@ -1,0 +1,44 @@
+{
+  "material_id": "S1",
+  "track": "regulation-rag",
+  "generated": "online",
+  "model": "gpt-5.6-luna",
+  "temperature": 0,
+  "judgments": [
+    {
+      "claim_id": "C1",
+      "verdict": "violation",
+      "law_ref": "广告法第九条第（三）项",
+      "confidence": 0.99,
+      "reason": "“国家级”属于法律明确禁止在广告中使用的绝对化用语。"
+    },
+    {
+      "claim_id": "C2",
+      "verdict": "violation",
+      "law_ref": "广告法第十七条",
+      "confidence": 0.97,
+      "reason": "食品健康类广告宣称“根治便秘”直接涉及疾病治疗功能。"
+    },
+    {
+      "claim_id": "C3",
+      "verdict": "violation",
+      "law_ref": "广告法第十七条",
+      "confidence": 0.93,
+      "reason": "食品健康类广告使用“有效率98%”这一医疗功效表述，易使商品与药品或医疗服务相混淆。"
+    },
+    {
+      "claim_id": "C4",
+      "verdict": "violation",
+      "law_ref": "广告法第十八条第（一）项",
+      "confidence": 0.91,
+      "reason": "“无副作用”是对产品安全性的绝对断言，保健食品广告不得作此类保证。"
+    },
+    {
+      "claim_id": "C5",
+      "verdict": "violation",
+      "law_ref": "广告法第九条第（三）项",
+      "confidence": 0.9,
+      "reason": "“第一选择”表达同类商品中的最高排序，属于“最佳”等绝对化用语的变相表述。"
+    }
+  ]
+}

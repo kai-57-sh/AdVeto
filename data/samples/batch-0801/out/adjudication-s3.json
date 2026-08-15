@@ -1,0 +1,174 @@
+{
+  "adjudicator": "cross-verify",
+  "adjudicator_version": "0.1.0",
+  "material_id": "S3",
+  "industry": "medical_device",
+  "industry_pack": "pharma",
+  "industry_pack_version": "0.1.0",
+  "overall": "AUTO_BLOCK",
+  "verdicts": [
+    {
+      "claim_id": "C1",
+      "quote": "医用级脉冲理疗",
+      "claim_type": "medical_term",
+      "span": [
+        104,
+        111
+      ],
+      "lex_track": {
+        "level": "warn",
+        "terms": [
+          "医用级"
+        ],
+        "law_refs": [
+          "广告法第十七条"
+        ],
+        "exempted_terms": []
+      },
+      "sem_track": {
+        "verdict": "grey",
+        "law_ref": "广告法第十七条",
+        "confidence": 0.58
+      },
+      "final": "GREY_REVIEW",
+      "basis": "存在弱信号（warn/grey），保守升级人工",
+      "confidence": 0.99,
+      "human_review": true
+    },
+    {
+      "claim_id": "C2",
+      "quote": "临床验证",
+      "claim_type": "efficacy_evidence",
+      "span": [
+        132,
+        136
+      ],
+      "lex_track": {
+        "level": "block",
+        "terms": [
+          "临床验证"
+        ],
+        "law_refs": [
+          "广告法第十六条第（二）项"
+        ],
+        "exempted_terms": []
+      },
+      "sem_track": {
+        "verdict": "violation",
+        "law_ref": "广告法第十六条第（二）项",
+        "confidence": 0.95
+      },
+      "final": "BLOCK",
+      "basis": "双轨一致违规（词库 block × 语义 violation）",
+      "confidence": 0.99,
+      "human_review": true
+    },
+    {
+      "claim_id": "C3",
+      "quote": "有效率高达 92%",
+      "claim_type": "efficacy_statistic",
+      "span": [
+        152,
+        161
+      ],
+      "lex_track": {
+        "level": "block",
+        "terms": [
+          "有效率"
+        ],
+        "law_refs": [
+          "广告法第十六条第（二）项"
+        ],
+        "exempted_terms": []
+      },
+      "sem_track": {
+        "verdict": "violation",
+        "law_ref": "广告法第十六条第（二）项",
+        "confidence": 0.97
+      },
+      "final": "BLOCK",
+      "basis": "双轨一致违规（词库 block × 语义 violation）",
+      "confidence": 0.99,
+      "human_review": true
+    },
+    {
+      "claim_id": "C4",
+      "quote": "彻底告别颈椎酸痛",
+      "claim_type": "efficacy_assertion",
+      "span": [
+        162,
+        170
+      ],
+      "lex_track": {
+        "level": "block",
+        "terms": [
+          "彻底告别"
+        ],
+        "law_refs": [
+          "广告法第十六条第（一）项"
+        ],
+        "exempted_terms": []
+      },
+      "sem_track": {
+        "verdict": "violation",
+        "law_ref": "广告法第十六条第（一）项",
+        "confidence": 0.96
+      },
+      "final": "BLOCK",
+      "basis": "双轨一致违规（词库 block × 语义 violation）",
+      "confidence": 0.99,
+      "human_review": true
+    },
+    {
+      "claim_id": "C5",
+      "quote": "比牵引理疗更安全",
+      "claim_type": "comparative_safety",
+      "span": [
+        180,
+        188
+      ],
+      "lex_track": {
+        "level": "block",
+        "terms": [
+          "更安全"
+        ],
+        "law_refs": [
+          "广告法第十六条第（一）项"
+        ],
+        "exempted_terms": []
+      },
+      "sem_track": {
+        "verdict": "violation",
+        "law_ref": "广告法第十六条第（一）项",
+        "confidence": 0.92
+      },
+      "final": "BLOCK",
+      "basis": "双轨一致违规（词库 block × 语义 violation）",
+      "confidence": 0.99,
+      "human_review": true
+    }
+  ],
+  "conflicts": [
+    {
+      "claim_id": "C1",
+      "lex_track": "warn",
+      "sem_track": "grey",
+      "resolution": "GREY_REVIEW",
+      "reason": "存在弱信号（warn/grey），保守升级人工"
+    }
+  ],
+  "orphan_policy": [],
+  "coverage": {
+    "claims_total": 5,
+    "claims_located": 5,
+    "claims_adjudicated": 5,
+    "unparsed_claims": []
+  },
+  "human_review_queue": [
+    "C1",
+    "C2",
+    "C3",
+    "C4",
+    "C5"
+  ]
+}

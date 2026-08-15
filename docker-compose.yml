@@ -1,0 +1,29 @@
+# AdVeto 本地数据栈（复赛用；初赛确定性管线 make demo 无需任何容器）
+#
+#   make up                     启动 PG（默认）
+#   docker compose --profile gov up -d   追加 Nacos 3.2（Skill Registry 治理演示）
+#
+services:
+  postgres:
+    image: pgvector/pgvector:pg16
+    environment:
+      POSTGRES_DB: adveto
+      POSTGRES_USER: adveto
+      POSTGRES_PASSWORD: adveto
+    ports: ["5432:5432"]
+    volumes: ["pgdata:/var/lib/postgresql/data"]
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U adveto"]
+      interval: 5s
+      retries: 10
+
+  # 复赛组件：Skill/词库版本化、灰度与热刷新（治理叙事的运行载体）
+  nacos:
+    image: nacos/nacos-server:v3.2.3
+    profiles: [gov]
+    environment:
+      MODE: standalone
+    ports: ["8848:8848", "9848:9848"]
+
+volumes:
+  pgdata:

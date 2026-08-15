@@ -1,0 +1,38 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "adveto/claims",
+  "title": "素材宣称清单（Parser 输出 / 各审查轨输入）",
+  "type": "object",
+  "required": ["material_id", "material_file", "industry", "claims"],
+  "properties": {
+    "material_id": { "type": "string", "pattern": "^S[0-9]+$" },
+    "material_file": { "type": "string" },
+    "industry": {
+      "type": "string",
+      "enum": ["general", "food", "food_health", "health_supplement",
+               "finance", "consumer_finance", "investment",
+               "medical_device", "pharma", "medical_service"]
+    },
+    "parser": { "type": "string" },
+    "claims": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["id", "quote", "claim_type", "confidence"],
+        "properties": {
+          "id": { "type": "string", "pattern": "^C[0-9]+$" },
+          "quote": { "type": "string", "minLength": 2, "description": "宣称原文，管线负责在素材中定位 span" },
+          "claim_type": {
+            "type": "string",
+            "enum": ["efficacy_assertion", "efficacy_statistic", "efficacy_evidence",
+                     "safety_assertion", "comparative_safety", "guaranteed_return",
+                     "superlative_claim", "authority_claim", "medical_term",
+                     "amount_claim", "service_promise", "false_urgency"]
+          },
+          "confidence": { "type": "number", "minimum": 0, "maximum": 1 }
+        }
+      }
+    }
+  }
+}

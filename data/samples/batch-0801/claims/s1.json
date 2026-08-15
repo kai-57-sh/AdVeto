@@ -1,0 +1,13 @@
+{
+  "material_id": "S1",
+  "material_file": "materials/S1-保健食品-直播口播稿.md",
+  "industry": "food_health",
+  "parser": "claim-extract@0.1.0（初赛以样例输出代替 LLM 解析，quote 定位由管线自动完成）",
+  "claims": [
+    { "id": "C1", "quote": "国家级研发实力", "claim_type": "authority_claim", "confidence": 0.96 },
+    { "id": "C2", "quote": "根治便秘", "claim_type": "efficacy_assertion", "confidence": 0.98 },
+    { "id": "C3", "quote": "有效率高达98%", "claim_type": "efficacy_statistic", "confidence": 0.97 },
+    { "id": "C4", "quote": "纯天然配方无副作用", "claim_type": "safety_assertion", "confidence": 0.94 },
+    { "id": "C5", "quote": "居家养生的第一选择", "claim_type": "superlative_claim", "confidence": 0.88 }
+  ]
+}

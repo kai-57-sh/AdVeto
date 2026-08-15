@@ -1,0 +1,76 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "adveto/adjudication",
+  "title": "三灯分级仲裁结果（cross-verify 输出 / 证据包输入）",
+  "type": "object",
+  "required": ["material_id", "industry", "overall", "verdicts", "conflicts", "coverage", "human_review_queue"],
+  "properties": {
+    "material_id": { "type": "string" },
+    "industry": { "type": "string" },
+    "industry_pack": { "type": ["string", "null"] },
+    "overall": { "enum": ["AUTO_PASS", "AUTO_BLOCK", "GREY_REVIEW"] },
+    "verdicts": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["claim_id", "quote", "final", "basis", "confidence", "human_review"],
+        "properties": {
+          "claim_id": { "type": "string" },
+          "quote": { "type": "string" },
+          "final": { "enum": ["PASS", "BLOCK", "GREY_REVIEW"] },
+          "basis": { "type": "string", "description": "判据说明——审计时回答'为什么这么判'" },
+          "confidence": { "type": "number", "minimum": 0, "maximum": 1 },
+          "lex_track": {
+            "type": "object",
+            "properties": {
+              "level": { "enum": ["pass", "warn", "block"] },
+              "terms": { "type": "array", "items": { "type": "string" } },
+              "law_refs": { "type": "array", "items": { "type": "string" } },
+              "exempted_terms": { "type": "array", "items": { "type": "string" } }
+            }
+          },
+          "sem_track": {
+            "type": "object",
+            "properties": {
+              "verdict": { "enum": ["pass", "grey", "violation", "missing"] },
+              "law_ref": { "type": ["string", "null"] },
+              "confidence": { "type": ["number", "null"] }
+            }
+          },
+          "human_review": { "type": "boolean" }
+        }
+      }
+    },
+    "conflicts": {
+      "type": "array",
+      "description": "互证冲突记录——分歧即证据，随证据包归档",
+      "items": {
+        "type": "object",
+        "required": ["claim_id", "lex_track", "sem_track", "resolution", "reason"],
+        "properties": {
+          "claim_id": { "type": "string" },
+          "lex_track": { "type": "string" },
+          "sem_track": { "type": "string" },
+          "resolution": { "const": "GREY_REVIEW" },
+          "reason": { "type": "string" }
+        }
+      }
+    },
+    "orphan_policy": {
+      "type": "array",
+      "description": "机械轨命中未落入解析宣称（Parser 漏抽）——未覆盖 ≠ 通过",
+      "items": { "type": "object" }
+    },
+    "coverage": {
+      "type": "object",
+      "required": ["claims_total", "claims_located", "claims_adjudicated", "unparsed_claims"],
+      "properties": {
+        "claims_total": { "type": "integer" },
+        "claims_located": { "type": "integer" },
+        "claims_adjudicated": { "type": "integer" },
+        "unparsed_claims": { "type": "array", "items": { "type": "string" } }
+      }
+    },
+    "human_review_queue": { "type": "array", "items": { "type": "string" } }
+  }
+}
